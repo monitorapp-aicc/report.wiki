@@ -1,1 +1,1 @@
-Welcome to the cve-2020-14210 wiki!
+* [report: CVE-2020-14210](https://github.com/monitorapp-aicc/report/wiki/CVE-2020-14210)
